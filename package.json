@@ -40,7 +40,7 @@
     "@react-spring/web": "^9.7.5",
     "add-to-calendar-button-react": "^2.7.3",
     "axios": "^1.8.2",
-    "firebase": "^11.0.1",
+    "firebase": "^13.5.1",
     "google-auth-library": "^10.1.0",
     "googleapis": "^153.0.0",
     "i18next": "^24.0.2",
